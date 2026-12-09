@@ -12,7 +12,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'library',
     'accounts',
-    'rest_framework'
+    'rest_framework',
     'drf_spectacular',
     'rest_framework_simplejwt'
 ]
