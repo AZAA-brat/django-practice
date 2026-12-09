@@ -23,8 +23,8 @@ REST_FRAMEWORK = {
     }
 
 SPECTACULAR_SETTINGS = {
-    "TITLE": "Tourism API",
-    "DESCRIPTION": "Backend of tourism platform",
+    "TITLE": "Library shop",
+    "DESCRIPTION": "Backend of book shop",
     "VERSION": "1.0.0",
     }
 
